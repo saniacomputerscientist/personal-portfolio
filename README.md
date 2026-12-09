@@ -36,6 +36,14 @@ You can view my live working portfolio here:
 • Recently started the Responsive Web Design Certification on freeCodeCamp to strengthen my core skills in Flexbox, CSS Grid, Accessibility, and Mobile-First Design.
 • Continuously updating and improving this portfolio as I learn new concepts and build more projects!
 
+### 🌟 Open-Source Contributions
+- **[fmicon](https://github.com):** Contributed plain HTML examples and improved project documentation (**2 Merged PRs** 🎉)
+
+### 🤝 Connect With Me
+- 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- 💬 Always open to learning, collaborating on beginner-friendly open-source issues, and connecting with fellow developers!
+
+
 ### 📬 Connect With Me
 
 
