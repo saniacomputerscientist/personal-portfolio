@@ -54,8 +54,3 @@ You can view my live working portfolio here:
 • Google Developer Profile: [My Profile](https://g.dev/saniacomputerscientist)
 
 
-
-
----
-*Maintained with consistency and daily updates.*
-
